@@ -1,0 +1,29 @@
+{
+  "best_model": "logreg_balanced",
+  "selection": "highest test ROC-AUC among imbalance-aware models",
+  "xgb_cv_roc_auc": 0.8875253302738848,
+  "xgb_best_params": {
+    "subsample": 0.7,
+    "n_estimators": 300,
+    "min_child_weight": 3,
+    "max_depth": 4,
+    "learning_rate": 0.02,
+    "gamma": 0.3,
+    "colsample_bytree": 1.0
+  },
+  "scale_pos_weight": 2.768561872909699,
+  "n_features": 90,
+  "test_metrics": {
+    "roc_auc": 0.8926657883179621,
+    "pr_auc": 0.7638463092767291,
+    "precision": 0.5883458646616542,
+    "recall": 0.8368983957219251,
+    "f1": 0.6909492273730684,
+    "accuracy": 0.801277501774308,
+    "tp": 313,
+    "fp": 219,
+    "tn": 816,
+    "fn": 61,
+    "name": "logreg_balanced"
+  }
+}
