@@ -1,0 +1,13 @@
+# Runtime deps - what the deployed Streamlit app needs to serve predictions,
+# SHAP explanations, and the insight layer. Kept lean on purpose so cloud
+# deploys stay fast. Dev/training tools live in requirements-dev.txt.
+# Pinned for Python 3.9 (arm64 macOS + Linux wheels available).
+
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.2
+xgboost==2.1.4
+shap==0.46.0
+matplotlib==3.9.4
+plotly==5.24.1
+streamlit==1.39.0
