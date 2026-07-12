@@ -1,0 +1,106 @@
+[
+  {
+    "feature": "total_per_tenure",
+    "mean_abs_shap": 0.8304
+  },
+  {
+    "feature": "InternetService",
+    "mean_abs_shap": 0.7968
+  },
+  {
+    "feature": "Contract",
+    "mean_abs_shap": 0.7123
+  },
+  {
+    "feature": "tenure",
+    "mean_abs_shap": 0.696
+  },
+  {
+    "feature": "nps_score",
+    "mean_abs_shap": 0.5071
+  },
+  {
+    "feature": "support_tickets_90d",
+    "mean_abs_shap": 0.4267
+  },
+  {
+    "feature": "StreamingMovies",
+    "mean_abs_shap": 0.3843
+  },
+  {
+    "feature": "StreamingTV",
+    "mean_abs_shap": 0.3311
+  },
+  {
+    "feature": "MultipleLines",
+    "mean_abs_shap": 0.2512
+  },
+  {
+    "feature": "TotalCharges",
+    "mean_abs_shap": 0.2492
+  },
+  {
+    "feature": "OnlineSecurity",
+    "mean_abs_shap": 0.2451
+  },
+  {
+    "feature": "PaymentMethod",
+    "mean_abs_shap": 0.2419
+  },
+  {
+    "feature": "last_contact_days",
+    "mean_abs_shap": 0.2238
+  },
+  {
+    "feature": "usage_trend_pct",
+    "mean_abs_shap": 0.2082
+  },
+  {
+    "feature": "ticket_text",
+    "mean_abs_shap": 0.1891
+  },
+  {
+    "feature": "tenure_bucket",
+    "mean_abs_shap": 0.1709
+  },
+  {
+    "feature": "DeviceProtection",
+    "mean_abs_shap": 0.1646
+  },
+  {
+    "feature": "TechSupport",
+    "mean_abs_shap": 0.1628
+  },
+  {
+    "feature": "OnlineBackup",
+    "mean_abs_shap": 0.1533
+  },
+  {
+    "feature": "PaperlessBilling",
+    "mean_abs_shap": 0.1407
+  },
+  {
+    "feature": "MonthlyCharges",
+    "mean_abs_shap": 0.1149
+  },
+  {
+    "feature": "gender",
+    "mean_abs_shap": 0.0984
+  },
+  {
+    "feature": "Partner",
+    "mean_abs_shap": 0.0983
+  },
+  {
+    "feature": "Dependents",
+    "mean_abs_shap": 0.0966
+  },
+  {
+    "feature": "PhoneService",
+    "mean_abs_shap": 0.0318
+  },
+  {
+    "feature": "SeniorCitizen",
+    "mean_abs_shap": 0.0108
+  }
+]
